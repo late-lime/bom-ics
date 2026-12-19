@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BOM IDW12300//Perth Forecast//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Perth Weather Forecast
+X-WR-TIMEZONE:Australia/Perth
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🌩️ 32°C — Mostly sunny
+DESCRIPTION:Mostly sunny. The chance of a thunderstorm about the hills this
+  afternoon. Light winds becoming southwesterly 20 to 30 km/h in the middle
+  of the day.\nMax: 32°C\nChance of rain: 5%
+LOCATION:Perth\, WA
+URL:https://www.bom.gov.au
+UID:IDW12300-20261220@bom.gov.au
+DTSTAMP:20261219T180658Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🌦️ 25°C — Possible morning shower (0 to 1 mm)
+DESCRIPTION:Medium chance of showers in the morning. Mostly sunny afternoon
+ . Winds southwesterly 15 to 25 km/h increasing to 25 to 40 km/h in the mor
+ ning then turning southerly 20 to 30 km/h in the evening.\nMin: 19°C  Max
+ : 25°C\nChance of rain: 40%\nRainfall: 0 to 1 mm
+LOCATION:Perth\, WA
+URL:https://www.bom.gov.au
+UID:IDW12300-20261221@bom.gov.au
+DTSTAMP:20261219T180658Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:☀️ 29°C — Sunny
+DESCRIPTION:Sunny. Winds southerly 15 to 25 km/h turning southeasterly 20 t
+ o 30 km/h during the morning.\nMin: 13°C  Max: 29°C\nChance of rain: 0%
+LOCATION:Perth\, WA
+URL:https://www.bom.gov.au
+UID:IDW12300-20261222@bom.gov.au
+DTSTAMP:20261219T180658Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:☀️ 33°C — Sunny
+DESCRIPTION:Sunny. Winds easterly 25 to 35 km/h.\nMin: 15°C  Max: 33°C\nC
+ hance of rain: 0%
+LOCATION:Perth\, WA
+URL:https://www.bom.gov.au
+UID:IDW12300-20261223@bom.gov.au
+DTSTAMP:20261219T180658Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:☀️ 38°C — Sunny
+DESCRIPTION:Sunny. Winds easterly 20 to 30 km/h turning northeasterly durin
+ g the morning.\nMin: 22°C  Max: 38°C\nChance of rain: 0%
+LOCATION:Perth\, WA
+URL:https://www.bom.gov.au
+UID:IDW12300-20261224@bom.gov.au
+DTSTAMP:20261219T180658Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:☀️ 36°C — Sunny
+DESCRIPTION:Sunny. Winds east to northeasterly 15 to 25 km/h shifting west 
+ to southwesterly 20 to 30 km/h during the day.\nMin: 23°C  Max: 36°C\nCh
+ ance of rain: 10%
+LOCATION:Perth\, WA
+URL:https://www.bom.gov.au
+UID:IDW12300-20261225@bom.gov.au
+DTSTAMP:20261219T180658Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:☀️ 29°C — Cloud clearing
+DESCRIPTION:Cloud clearing. Winds southerly 20 to 30 km/h.\nMin: 19°C  Max
+ : 29°C\nChance of rain: 5%
+LOCATION:Perth\, WA
+URL:https://www.bom.gov.au
+UID:IDW12300-20261226@bom.gov.au
+DTSTAMP:20261219T180658Z
+END:VEVENT
+END:VCALENDAR
